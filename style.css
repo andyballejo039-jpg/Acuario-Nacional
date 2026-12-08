@@ -1,0 +1,163 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eaf8fc;
+    color: #123747;
+}
+
+/* ENCABEZADO */
+
+header {
+    background: linear-gradient(135deg, #006994, #00b4d8);
+    color: white;
+    text-align: center;
+    padding: 55px 20px;
+}
+
+header h1 {
+    font-size: 42px;
+    margin-bottom: 12px;
+}
+
+header p {
+    font-size: 19px;
+}
+
+/* MENU */
+
+nav {
+    background-color: #003f5c;
+    padding: 18px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 18px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #50e3e6;
+}
+
+/* SECCIONES */
+
+section {
+    padding: 65px 8%;
+    text-align: center;
+}
+
+section h2 {
+    color: #0077a8;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+section p {
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+/* INICIO */
+
+.principal {
+    background: linear-gradient(180deg, #c9f0fa, #eaf8fc);
+    padding: 100px 10%;
+}
+
+/* TARJETAS */
+
+.contenedor {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.tarjeta {
+    background-color: white;
+    width: 280px;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+    transition: 0.3s;
+}
+
+.tarjeta:hover {
+    transform: translateY(-8px);
+}
+
+.tarjeta img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.tarjeta h3 {
+    color: #0077a8;
+    padding: 15px;
+}
+
+.tarjeta p {
+    padding: 0 15px 20px;
+}
+
+/* GALERIA */
+
+#galeria img {
+    width: 300px;
+    max-width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 5px 12px rgba(0,0,0,0.2);
+}
+
+/* FOTO DEL GRUPO */
+
+.foto-grupo {
+    width: 400px;
+    max-width: 100%;
+    border-radius: 15px;
+    margin-top: 25px;
+}
+
+/* PIE DE PAGINA */
+
+footer {
+    background-color: #003f5c;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* ADAPTACION A CELULARES */
+
+@media (max-width: 650px) {
+    header h1 {
+        font-size: 30px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    section {
+        padding: 45px 5%;
+    }
+}
